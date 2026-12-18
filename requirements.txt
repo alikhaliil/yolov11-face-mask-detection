@@ -1,0 +1,8 @@
+ultralytics>=8.3.0
+torch>=2.0.0
+lxml
+tqdm
+numpy
+matplotlib
+seaborn
+opencv-python
